@@ -4,8 +4,8 @@ rm(list=ls())
 # las funciones survey(), srvyr() permiten el manejo de muestras complejas
 require(tidyverse);require(dplyr);require(survey);require(srvyr)
 
-# directorio de trabajo
-setwd('C:/Users/Diego B Vargas/Documents/PPGDR Doutorado/Disciplinas/Metodología Cuantitativa/tesis')
+# agregar directorio de trabajo
+setwd('...')
 
 # tablas de datos 
 viviendas <- read_csv('viviendas.csv')
