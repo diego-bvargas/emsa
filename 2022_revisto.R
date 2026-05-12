@@ -218,7 +218,7 @@ write_xlsx(tabla_2022_seg_hab_ent,
            path = "tabla_2022_seg_hab_ent.xlsx")
 
 
-### população absoluta hablaind=1 em Chiapas
+### poblacion absoluta hablaind=1 en Chiapas
 
 pop_chiapas_hab <- enigh2022compindMexico |>
   filter(entidad2022 == 7, indigenas == 1) |>
